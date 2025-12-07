@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc chị thi tốt</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="shortcut icon" href="./graduation.png" type="image/x-icon">
+</head>
+<body>
+
+    <canvas></canvas>
+
+    <div class='container3'>
+        <img id="letter1" src="./graduation.png" width="130" height="130">
+    </div>
+
+    <div class="container1">
+        <div class="letter1">Chúc</div>
+        <div class="letter1">sĩ</div>
+        <div class="letter1">tử</div>
+        <div class="letter1">dễ</div>
+        <div class="letter1">thương</div>
+        <div class="letter1">nhất</div>
+        <div class="letter1">quả</div>
+        <div class="letter1">đất</div>
+        <div class="letter1">của</div>
+        <div class="letter1">anh</div>
+    </div> 
+
+    <div class="container2">
+        <div class="letter1">thành</div>
+        <div class="letter1">công</div>
+        <div class="letter1">trong</div>
+        <div class="letter1">kỳ</div>
+        <div class="letter1">thi</div>
+        <div class="letter1">này</div>
+        <div class="letter1">nhé!</div>
+        <div class="letter1">Chúc</div>
+        <div class="letter1">chị</div>
+        <div class="letter1">may</div>
+        <div class="letter1">mắn!</div>
+    </div> 
+
+    <div class="container">
+
+        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" 
+            stroke-linecap="round" stroke-linejoin="round" class="heart">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+        </svg>
+
+        <div class="circle"></div>
+        <span class="save"></span>
+
+    </div>
+
+    <audio src="music.mp3" autoplay></audio>
+    <script src="main.js"></script>
+</body>
+</html>
